@@ -1,3 +1,5 @@
+<sub><sup><i>made by AI</i></sup></sub>
+
 # apk-releases
 
 This repository is no longer used. Each app is now released from its own repository:
